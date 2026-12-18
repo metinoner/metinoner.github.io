@@ -31,3 +31,8 @@ npx serve .
 ## Vercel'e yayınlama
 
 Vercel, bağlı GitHub deposuna her push'ta otomatik olarak yeni bir production deploy üretir.
+
+## Yayın adresleri
+
+- GitHub Pages: https://metinoner.github.io
+- Vercel: https://dr-metin-oner-site.vercel.app
